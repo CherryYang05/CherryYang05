@@ -37,7 +37,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/OneGrove/bentopdf-desktop"><strong>BentoPDF Desktop</strong></a>&nbsp; <a href="https://github.com/OneGrove/bentopdf-desktop/stargazers"><img align="absmiddle" height="16" alt="BentoPDF Desktop Stars" src="https://img.shields.io/github/stars/OneGrove/bentopdf-desktop?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
-      非官方桌面版，支持 macOS 和 Windows<br>
+      非官方桌面版 · macOS / Windows<br>
       <sub><a href="https://github.com/OneGrove/bentopdf-desktop/releases/latest">下载应用 ↗</a></sub>
     </td>
   </tr>
