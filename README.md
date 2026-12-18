@@ -23,17 +23,7 @@
 - **计算机系统**　[五级流水线 CPU](https://github.com/CherryYang05/OpenMIPS_CPU) · [32 位 x86 内核](https://github.com/CherryYang05/LinuxKernel) · [TCP/IP 协议栈](https://github.com/CherryYang05/TCPIPImplementation)
 - **日常工具**　[Agent Skills](https://github.com/CherryYang05/myskills) · [每日计划](https://github.com/CherryYang05/daily-planner) · [新系统配置](https://github.com/CherryYang05/EasyNewOS)
 
-### [Bearguin](https://bearguin.cn/) · 文章选读
-
-- <sub>2026-10-23</sub> &nbsp; [上下文压缩](https://bearguin.cn/archives/shang-xia-wen-ya-suo)
-- <sub>2026-10-23</sub> &nbsp; [KV Cache 与上下文设计：为什么 Agent 要保持前缀稳定？](https://bearguin.cn/archives/kv-cache%E4%B8%8A%E4%B8%8B%E6%96%87%E8%AE%BE%E8%AE%A1)
-- <sub>2026-09-29</sub> &nbsp; [从“AI 平权”到“可信执行”：LLM 与 Agent 的下一阶段](https://bearguin.cn/archives/%E4%BB%8E%E2%80%9Cai%E5%B9%B3%E6%9D%83%E2%80%9D%E5%88%B0%E2%80%9C%E5%8F%AF%E4%BF%A1%E6%89%A7%E8%A1%8C%E2%80%9D%EF%BC%9Allm%E4%B8%8Eagent%E7%9A%84%E4%B8%8B%E4%B8%80%E9%98%B6%E6%AE%B5)
-- <sub>2026-08-29</sub> &nbsp; [苦涩的教训](https://bearguin.cn/archives/the-bitter-lesson)
-
-[更多文章 →](https://bearguin.cn/) &nbsp;·&nbsp; [CSDN](https://blog.csdn.net/qq_42650988) &nbsp;·&nbsp; [旧博客归档](https://cherryyang05.github.io/hexo-blog/)
-
-<details>
-<summary>GitHub 统计与项目 Star</summary>
+### GitHub 统计与项目 Star
 
 [![BearAgent · Stars](https://img.shields.io/github/stars/OneGrove/BearAgent?style=flat-square&label=BearAgent&logo=github&logoColor=white&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/BearAgent "查看 BearAgent")
 [![myskills · Stars](https://img.shields.io/github/stars/CherryYang05/myskills?style=flat-square&label=myskills&logo=github&logoColor=white&labelColor=4C566A&color=5E81AC)](https://github.com/CherryYang05/myskills "查看 myskills")
@@ -49,5 +39,3 @@
 <p>
 <a href="https://github.com/CherryYang05?tab=overview"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=CherryYang05&amp;theme=dark&amp;card_width=350&amp;card_height=200&amp;border_radius=18&amp;timezone=Asia%2FShanghai&amp;disable_animations=true&amp;background=00000000&amp;border=30363D&amp;ring=FF8000&amp;fire=FF8000&amp;currStreakLabel=FF8000"><source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com/?user=CherryYang05&amp;theme=default&amp;card_width=350&amp;card_height=200&amp;border_radius=18&amp;timezone=Asia%2FShanghai&amp;disable_animations=true&amp;background=FFFFFF&amp;border=E4E2E2&amp;ring=FF8000&amp;fire=FF8000&amp;currStreakLabel=FF8000"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=CherryYang05&amp;theme=dark&amp;card_width=594&amp;card_height=200&amp;border_radius=18&amp;timezone=Asia%2FShanghai&amp;disable_animations=true&amp;background=00000000&amp;border=30363D&amp;ring=FF8000&amp;fire=FF8000&amp;currStreakLabel=FF8000"><img src="https://streak-stats.demolab.com/?user=CherryYang05&amp;theme=default&amp;card_width=594&amp;card_height=200&amp;border_radius=18&amp;timezone=Asia%2FShanghai&amp;disable_animations=true&amp;background=FFFFFF&amp;border=E4E2E2&amp;ring=FF8000&amp;fire=FF8000&amp;currStreakLabel=FF8000" alt="连续贡献记录：累计贡献、当前连续天数与最长连续天数" width="524"></picture></a>
 </p>
-
-</details>
