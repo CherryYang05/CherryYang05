@@ -16,12 +16,32 @@
 
 ### [OneGrove](https://github.com/OneGrove) · 本地优先的应用生态
 
-| 项目 | 用途 | 入口 | Stars |
-| --- | --- | --- | --- |
-| [**BearAgent**](https://github.com/OneGrove/BearAgent) | 在本地运行受限的文件任务，回看 Agent 的执行记录 | [路线图](https://github.com/OneGrove/BearAgent/blob/main/docs/project/roadmap.md) | [![BearAgent Stars](https://img.shields.io/github/stars/OneGrove/BearAgent?style=flat-square&label=%E2%98%85&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/BearAgent/stargazers) |
-| [**offline-html**](https://github.com/OneGrove/offline-html) | 用一份 HTML 离线阅读、编辑、批注和演示报告 | [模板](https://github.com/OneGrove/offline-html/blob/master/offline-report.html) | [![offline-html Stars](https://img.shields.io/github/stars/OneGrove/offline-html?style=flat-square&label=%E2%98%85&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/offline-html/stargazers) |
-| [**ThreadLine**](https://github.com/OneGrove/ThreadLine) | 记录学习目标和卡点，换个 AI 会话也能接着学。还在设计中 | [需求文档](https://github.com/OneGrove/ThreadLine/blob/master/docs/prd/PRD.md) | [![ThreadLine Stars](https://img.shields.io/github/stars/OneGrove/ThreadLine?style=flat-square&label=%E2%98%85&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/ThreadLine/stargazers) |
-| [**BentoPDF Desktop**](https://github.com/OneGrove/bentopdf-desktop) | 给 BentoPDF 做的非官方桌面封装，支持 macOS 和 Windows | [下载](https://github.com/OneGrove/bentopdf-desktop/releases/latest) | [![bentopdf-desktop Stars](https://img.shields.io/github/stars/OneGrove/bentopdf-desktop?style=flat-square&label=%E2%98%85&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/bentopdf-desktop/stargazers) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OneGrove/BearAgent"><strong>BearAgent</strong></a>&nbsp; <a href="https://github.com/OneGrove/BearAgent/stargazers"><img align="absmiddle" height="16" alt="BearAgent Stars" src="https://img.shields.io/github/stars/OneGrove/BearAgent?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
+      在本地运行 Agent，逐步回看执行记录<br>
+      <sub><a href="https://github.com/OneGrove/BearAgent/blob/main/docs/project/roadmap.md">开发路线图 ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OneGrove/offline-html"><strong>offline-html</strong></a>&nbsp; <a href="https://github.com/OneGrove/offline-html/stargazers"><img align="absmiddle" height="16" alt="offline-html Stars" src="https://img.shields.io/github/stars/OneGrove/offline-html?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
+      编辑、批注和演示单文件离线报告<br>
+      <sub><a href="https://github.com/OneGrove/offline-html/blob/master/offline-report.html">查看模板 ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OneGrove/ThreadLine"><strong>ThreadLine</strong></a>&nbsp; <a href="https://github.com/OneGrove/ThreadLine/stargazers"><img align="absmiddle" height="16" alt="ThreadLine Stars" src="https://img.shields.io/github/stars/OneGrove/ThreadLine?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
+      跨会话记录学习进度与卡点<br>
+      <sub><a href="https://github.com/OneGrove/ThreadLine/blob/master/docs/prd/PRD.md">产品设计 ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OneGrove/bentopdf-desktop"><strong>BentoPDF Desktop</strong></a>&nbsp; <a href="https://github.com/OneGrove/bentopdf-desktop/stargazers"><img align="absmiddle" height="16" alt="BentoPDF Desktop Stars" src="https://img.shields.io/github/stars/OneGrove/bentopdf-desktop?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
+      非官方桌面版，支持 macOS 和 Windows<br>
+      <sub><a href="https://github.com/OneGrove/bentopdf-desktop/releases/latest">下载应用 ↗</a></sub>
+    </td>
+  </tr>
+</table>
 
 <p>
 <a href="https://github.com/CherryYang05?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CherryYang05&amp;theme=github_dark&amp;hide_logo=true&amp;bg_color=00000000&amp;title_color=E6EDF3&amp;text_color=C9D1D9&amp;icon_color=8B949E"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CherryYang05&amp;theme=github&amp;hide_logo=true&amp;title_color=24292F&amp;text_color=24292F&amp;icon_color=6E7781" alt="GitHub 统计：Commit、PR、Issue、Stars 与参与的仓库" width="220"></picture></a>
