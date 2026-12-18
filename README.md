@@ -2,8 +2,6 @@
 
 **计算机系统 · AI Infra · Agent Runtime**　[博客](https://bearguin.cn/) · [OneGrove](https://github.com/OneGrove)
 
-我用 Verilog 写过五级流水线 CPU，也用 Java 实现过 TCP/IP 协议栈。最近在做 [BearAgent](https://github.com/OneGrove/BearAgent)。我想弄清楚，Agent 执行到一半停下来时，怎样才能知道它改过哪些文件，又能从哪一步安全地继续？
-
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
@@ -11,9 +9,9 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### [OneGrove](https://github.com/OneGrove) · 我在做的工具
+### [OneGrove](https://github.com/OneGrove) · 本地优先的应用生态
 
-我希望每个工具都能独立使用，需要时再把它们连起来。
+探索独立应用之间的互操作性，让人和 AI Agent 都能从报告中的结论追溯到原始资料与执行记录。
 
 | 项目 | 用途 | 入口 |
 | --- | --- | --- |
