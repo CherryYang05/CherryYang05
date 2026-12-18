@@ -18,24 +18,24 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="262" valign="top">
       <a href="https://github.com/OneGrove/BearAgent"><strong>BearAgent</strong></a>&nbsp; <a href="https://github.com/OneGrove/BearAgent/stargazers"><img align="absmiddle" height="16" alt="BearAgent Stars" src="https://img.shields.io/github/stars/OneGrove/BearAgent?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
-      在本地运行 Agent，逐步回看执行记录<br>
+      本地运行 Agent，回看执行记录<br>
       <sub><a href="https://github.com/OneGrove/BearAgent/blob/main/docs/project/roadmap.md">开发路线图 ↗</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="262" valign="top">
       <a href="https://github.com/OneGrove/offline-html"><strong>offline-html</strong></a>&nbsp; <a href="https://github.com/OneGrove/offline-html/stargazers"><img align="absmiddle" height="16" alt="offline-html Stars" src="https://img.shields.io/github/stars/OneGrove/offline-html?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
       编辑、批注和演示单文件离线报告<br>
       <sub><a href="https://github.com/OneGrove/offline-html/blob/master/offline-report.html">查看模板 ↗</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="262" valign="top">
       <a href="https://github.com/OneGrove/ThreadLine"><strong>ThreadLine</strong></a>&nbsp; <a href="https://github.com/OneGrove/ThreadLine/stargazers"><img align="absmiddle" height="16" alt="ThreadLine Stars" src="https://img.shields.io/github/stars/OneGrove/ThreadLine?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
       跨会话记录学习进度与卡点<br>
       <sub><a href="https://github.com/OneGrove/ThreadLine/blob/master/docs/prd/PRD.md">产品设计 ↗</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="262" valign="top">
       <a href="https://github.com/OneGrove/bentopdf-desktop"><strong>BentoPDF Desktop</strong></a>&nbsp; <a href="https://github.com/OneGrove/bentopdf-desktop/stargazers"><img align="absmiddle" height="16" alt="BentoPDF Desktop Stars" src="https://img.shields.io/github/stars/OneGrove/bentopdf-desktop?style=flat&amp;label=%E2%98%85&amp;labelColor=4C566A&amp;color=5E81AC"></a><br>
       非官方桌面版 · macOS / Windows<br>
       <sub><a href="https://github.com/OneGrove/bentopdf-desktop/releases/latest">下载应用 ↗</a></sub>
