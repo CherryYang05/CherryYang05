@@ -18,9 +18,6 @@
 | [**ThreadLine**](https://github.com/OneGrove/ThreadLine) | 记录学习目标和卡点，换个 AI 会话也能接着学。还在设计中 | [需求文档](https://github.com/OneGrove/ThreadLine/blob/master/docs/prd/PRD.md) |
 | [**BentoPDF Desktop**](https://github.com/OneGrove/bentopdf-desktop) | 给 BentoPDF 做的非官方桌面封装，支持 macOS 和 Windows | [下载](https://github.com/OneGrove/bentopdf-desktop/releases/latest) |
 
-- **计算机系统**　[五级流水线 CPU](https://github.com/CherryYang05/OpenMIPS_CPU) · [32 位 x86 内核](https://github.com/CherryYang05/LinuxKernel) · [TCP/IP 协议栈](https://github.com/CherryYang05/TCPIPImplementation)
-- **日常工具**　[Agent Skills](https://github.com/CherryYang05/myskills) · [每日计划](https://github.com/CherryYang05/daily-planner) · [新系统配置](https://github.com/CherryYang05/EasyNewOS)
-
 [![BearAgent · Stars](https://img.shields.io/github/stars/OneGrove/BearAgent?style=flat-square&label=BearAgent&logo=github&logoColor=white&labelColor=4C566A&color=5E81AC)](https://github.com/OneGrove/BearAgent "查看 BearAgent")
 [![myskills · Stars](https://img.shields.io/github/stars/CherryYang05/myskills?style=flat-square&label=myskills&logo=github&logoColor=white&labelColor=4C566A&color=5E81AC)](https://github.com/CherryYang05/myskills "查看 myskills")
 [![OpenMIPS_CPU · Stars](https://img.shields.io/github/stars/CherryYang05/OpenMIPS_CPU?style=flat-square&label=OpenMIPS_CPU&logo=github&logoColor=white&labelColor=4C566A&color=5E81AC)](https://github.com/CherryYang05/OpenMIPS_CPU "查看 OpenMIPS_CPU")
