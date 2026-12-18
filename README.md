@@ -11,8 +11,6 @@
 
 ### [OneGrove](https://github.com/OneGrove) · 本地优先的应用生态
 
-探索独立应用之间的互操作性，让人和 AI Agent 都能从报告中的结论追溯到原始资料与执行记录。
-
 | 项目 | 用途 | 入口 |
 | --- | --- | --- |
 | [**BearAgent**](https://github.com/OneGrove/BearAgent) | 在本地运行受限的文件任务，回看 Agent 的执行记录 | [路线图](https://github.com/OneGrove/BearAgent/blob/main/docs/project/roadmap.md) |
